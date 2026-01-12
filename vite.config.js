@@ -37,6 +37,7 @@ export default defineConfig(({ command }) => {
       outDir: '../dist',
       emptyOutDir: true,
     },
+    base: '/goit-advancedjs-hw-02/',
     plugins: [
       injectHTML(),
       FullReload(['./src/**/**.html']),
